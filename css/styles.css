@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.section__wrapper {
+    height: 100vh;
+    display: flex;    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.team__h1, .team__p{
+    text-align: center;
+    max-width: 60rem;
+}
+
+.team__p{
+    font-size: 1.4rem;
+    margin-top: .5rem;
+
+}
+
+.email__field{
+    color: rgb(0, 101, 234);
+}
+
+.cards__container {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    width: calc((100% / 3) - 1rem * 3);
+    background-color: black;
+    color: white;
+}
+
+.left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+}
+
+/* .right{
+    padding: 1.6rem;
+} */
+
+img {
+    width: 5rem;
+    height: 100%;
+}
